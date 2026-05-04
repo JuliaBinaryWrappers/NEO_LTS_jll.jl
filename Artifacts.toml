@@ -1,0 +1,24 @@
+[[NEO_LTS]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+debug = "false"
+git-tree-sha1 = "c319fd30da498d8b680b3480ed6ff10fe964a291"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[NEO_LTS.download]]
+    sha256 = "2cceb34ddf5ed69019dc1c7a07d3fa64a571e86ca8ff862ad5a21a9842c43d04"
+    url = "https://github.com/JuliaBinaryWrappers/NEO_LTS_jll.jl/releases/download/NEO_LTS-v25.18.33578+0/NEO_LTS.v25.18.33578.x86_64-linux-gnu-cxx11-debug+false.tar.gz"
+[[NEO_LTS]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+debug = "true"
+git-tree-sha1 = "27f035720919ad3f65a4216ab82a329640c23242"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[NEO_LTS.download]]
+    sha256 = "3e10b7793178d5a085987ea8d52b2e5cc5c39bcaec22d7414cd9853517cf8751"
+    url = "https://github.com/JuliaBinaryWrappers/NEO_LTS_jll.jl/releases/download/NEO_LTS-v25.18.33578+0/NEO_LTS.v25.18.33578.x86_64-linux-gnu-cxx11-debug+true.tar.gz"
